@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 660" width="180" height="594" role="img" aria-label="Executioner's Blade in ASCII"><style>text{font:bold 9px Consolas,monospace;fill:#c9d1d9}@media(prefers-color-scheme:light){text{fill:#343b44}}</style><text x="40" y="17" textLength="20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">++##</text>
+<text x="45" y="25" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+##</text>
+<text x="45" y="33" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+##</text>
+<text x="45" y="41" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">///</text>
+<text x="45" y="49" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@@</text>
+<text x="45" y="57" textLength="20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">++##</text>
+<text x="50" y="65" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+##</text>
+<text x="50" y="73" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">///</text>
+<text x="50" y="81" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@@</text>
+<text x="50" y="89" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">///</text>
+<text x="50" y="97" textLength="20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">++##</text>
+<text x="55" y="105" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+##</text>
+<text x="55" y="113" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@@</text>
+<text x="55" y="121" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">///</text>
+<text x="55" y="129" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@@</text>
+<text x="55" y="137" textLength="20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">++##</text>
+<text x="60" y="145" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+##</text>
+<text x="60" y="153" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">///</text>
+<text x="60" y="161" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@@</text>
+<text x="60" y="169" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+##</text>
+<text x="55" y="177" textLength="70" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@@@@@@@@@@@@@</text>
+<text x="20" y="185" textLength="105" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@@@@@@@#########@@@@@</text>
+<text x="20" y="193" textLength="95" lengthAdjust="spacingAndGlyphs" xml:space="preserve">##@@@@@@@@@@@%MMM%@</text>
+<text x="30" y="201" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MM%%%%%%%%MMM%@</text>
+<text x="30" y="209" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMM%%%%MMMMM%@</text>
+<text x="30" y="217" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMM%@</text>
+<text x="30" y="225" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMM%@</text>
+<text x="35" y="233" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMM%@</text>
+<text x="35" y="241" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMM%@</text>
+<text x="35" y="249" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMM%@</text>
+<text x="50" y="257" textLength="70" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMM=@</text>
+<text x="60" y="265" textLength="60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMM==@</text>
+<text x="65" y="273" textLength="60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMM====@</text>
+<text x="70" y="281" textLength="55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMM=====@</text>
+<text x="70" y="289" textLength="55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MM======@</text>
+<text x="70" y="297" textLength="55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.M=======@</text>
+<text x="70" y="305" textLength="55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.========@</text>
+<text x="70" y="313" textLength="55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.=======%@</text>
+<text x="65" y="321" textLength="65" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.=======MM%@</text>
+<text x="55" y="329" textLength="75" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.========MMM%@</text>
+<text x="45" y="337" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.M========MMMM%@</text>
+<text x="45" y="345" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.========MMMMM%@</text>
+<text x="45" y="353" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.=======MMMMMM%@</text>
+<text x="45" y="361" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.======MMMMMMM%@</text>
+<text x="50" y="369" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.====MMMMMMMMM%@</text>
+<text x="50" y="377" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.===MMMMMMMMMM+@</text>
+<text x="50" y="385" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.==MMMMMMMMMM++@</text>
+<text x="50" y="393" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.=MMMMMMMMMM++%@</text>
+<text x="50" y="401" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMM++M%@</text>
+<text x="50" y="409" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMM++MM%@</text>
+<text x="55" y="417" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMM++MMMM%@</text>
+<text x="55" y="425" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMM++MMMMM%@</text>
+<text x="55" y="433" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMM++MMMMMM%@</text>
+<text x="55" y="441" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMM++MMMMMMM%@</text>
+<text x="55" y="449" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMM++MMMMMMMM%@</text>
+<text x="55" y="457" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MM++MMMMMMMMM%@</text>
+<text x="60" y="465" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.++MM@@@@MMMMM%@</text>
+<text x="60" y="473" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.+MM@@    @MMM%@</text>
+<text x="60" y="481" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMM@      @MM%@</text>
+<text x="60" y="489" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MM@        @M%@</text>
+<text x="60" y="497" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MM@        @M%@</text>
+<text x="60" y="505" textLength="90" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MM@        @MM%@</text>
+<text x="65" y="513" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MM@       @MM%@</text>
+<text x="65" y="521" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MM@       @MM%@</text>
+<text x="65" y="529" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMM@@    @MMM%@</text>
+<text x="65" y="537" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMM@@@@MMMM%@</text>
+<text x="65" y="545" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMM%@</text>
+<text x="65" y="553" textLength="90" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMMM%@</text>
+<text x="70" y="561" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMM%@</text>
+<text x="70" y="569" textLength="85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMMM%@</text>
+<text x="75" y="577" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMM%@</text>
+<text x="75" y="585" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMM%@</text>
+<text x="80" y="593" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMMM%@</text>
+<text x="85" y="601" textLength="75" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMM%@</text>
+<text x="90" y="609" textLength="75" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMMMM%@</text>
+<text x="100" y="617" textLength="65" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMMM%@</text>
+<text x="110" y="625" textLength="60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMMMM%@</text>
+<text x="120" y="633" textLength="50" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMMMM%@</text>
+<text x="135" y="641" textLength="40" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@.MMMM%@</text>
+<text x="160" y="649" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">##@</text></svg>
