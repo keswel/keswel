@@ -1,5 +1,7 @@
 CS @ UTSA
 
-RowdyHacks XII (Best Gemini Usage)
+rowdyhacks XII (best gemini usage)
 
 automating my life .-.
+
+beatuploader.app
